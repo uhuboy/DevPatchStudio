@@ -1,0 +1,10 @@
+- **Purpose**: A Dark Mode (Slate-950 & Neon Emerald-400) Landing Page for a freelance software engineer specializing in bug fixing, web application optimization, and full-stack development, built with React, Tailwind CSS, and Lucide-compatible icons.
+- **Structure**:
+  - **Navbar**: Sticky navigation bar with section anchors (`#hero`, `#bento-features`, `#before-after`, `#pricing`) and a mode toggle to switch between Live Preview and the unabbreviated React + Vite source code viewer.
+  - **HeroSection**: Bold gradient typography headline, primary CTA with hover scale & emerald glow, interactive Demo Video Modal trigger button, tech stack badges, and a sample diagnostic card.
+  - **BentoFeatures**: 12-column asymmetric Bento Grid highlighting 5 core service capabilities with hover lift (`hover:-translate-y-1 hover:border-emerald-500/50 transition-all duration-300`).
+  - **BeforeAfterShowcase**: Interactive Before/After case studies section allowing users to switch between 3 sample bug-fix/optimization case studies (E-Commerce Flash Sale Race Condition, React Admin Table Virtualization, and Legacy Report Stream Export) and toggle between Split Comparison, Before-only, and After-only views.
+  - **PricingSection**: 3-column pricing comparison cards with interactive plan selection and emerald glow CTAs.
+  - **DemoVideoModal & Footer**: Step-by-step interactive debugging walkthrough modal and clean multi-column footer.
+- **Data provenance**:
+  - All service descriptions, diagnostic metrics, Before/After code snippets, and pricing tiers are clearly labeled sample showcase data created to fulfill the user's UI/UX and component specifications.
